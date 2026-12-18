@@ -1,0 +1,17 @@
+{
+  "name": "pmg-prd-product-requirements-doc",
+  "displayName": "Writing Sharp, Decision-Ready Product Requirements Documents (PRDs) (Viết tài liệu yêu cầu sản phẩm (PRD) sắc bén, sẵn sàng ra quyết định)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-prd-product-requirements-doc",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Sharp, Decision-Ready Product Requirements Documents (PRDs) | Viết tài liệu yêu cầu sản phẩm (PRD) sắc bén, sẵn sàng ra quyết định - Soạn thảo tài liệu PRD súc tích",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-prd-product-requirements-doc (Viết tài liệu yêu cầu sản phẩm (PRD) sắc bén, sẵn sàng ra quyết định) to my current task",
+    "Validate inputs and checklist for pmg-prd-product-requirements-doc"
+  ]
+}
